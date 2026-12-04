@@ -40,18 +40,29 @@
 # else:
 #     print("String is not Palindrome")
 
-import random
+# import random
 
-num = random.randint(1,11)
+# num = random.randint(1,11)
 
-print(num)
+# print(num)
 
-guess = int(input("Please guess your Nu :-"))
+# guess = int(input("Please guess your Nu :-"))
 
-if num == guess:
-	print("You are right")
+# if num == guess:
+# 	print("You are right")
 
-else:
-	print("Sorry you are wronge")
+# else:
+# 	print("Sorry you are wronge")
+
+
+def sum (a,b):
+	return a+b;
+
+a = 5
+b = 6
+
+print(sum(a,b))
+
+
 
 
